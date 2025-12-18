@@ -1,0 +1,110 @@
+:root {
+    --principal: #fdfdfd;
+    --secundario: #036317;
+    --gris-claro: #000a64;
+    --blanco: #000a64;
+    --negro: #fdfdfd;
+}
+
+* {
+    margin: 0;
+    padding: 50;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--blanco);
+    color: var(--negro);
+}
+
+/* CABECERA Y MENÚ */
+header {
+    background-color: var(--principal);
+    padding: 15px 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--blanco);
+    font-size: 1.6em;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style:-webkit-radial-gradient();
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: var(--blanco);
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+nav ul li a.activo {background-color: var(--secundario);}
+
+/* SECCIONES */
+section {
+    padding: 50px 30px;
+}
+
+section:nth-child(even) {
+    background-color: var(--gris-claro);
+}
+
+/* GALERÍA */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* FORMULARIO */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: var(--secundario);
+    color: var(--blanco);
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: var(--principal);
+    color: var(--blanco);
+    text-align: center;
+    padding: 250px;
+}
+
+footer .redes img {
+    width: 150px;
+    margin:0px;
+    filter: brightness(0) invert(1);
+}

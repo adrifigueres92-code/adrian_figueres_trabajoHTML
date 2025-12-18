@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Empresa - Presupuesto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header>
+    <nav>
+        <div class="logo">
+        <img src="img/logoempresa.jpg" alt="Electrónica Figueres">
+        </div>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="presupuesto.html" class="activo">Presupuesto</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section>
+        <h2>Solicitar presupuesto</h2>
+        <form action="#" method="post">
+        <p><label for="nombre">Nombre</label><input type="text" id="nombre" required></p>
+        <p><label for="email">Email</label><input type="email" id="email" required></p>
+        <p><label for="telefono">Teléfono</label><input type="tel" id="telefono" pattern="[0-9]{9}" title="9 dígitos" required></p>
+        <p><label for="mensaje">Solicite más información</label><textarea id="mensaje" rows="5" required></textarea></p>
+        <p><input type="checkbox" id="privacidad" required><label for="privacidad">Acepto la Política de privacidad</label></p>
+        <button type="submit">Enviar</button>
+        </form>
+    </section>
+</main>
+<footer>
+    <p>Aviso legal © 2025 Mi Empresa</p>
+</footer>
+</body>
+</html>
